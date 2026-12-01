@@ -186,6 +186,14 @@ export const cvData = {
   publications: [
     {
       title:
+        "The Documentary Nakba: The Impact of Israeli Aggression on Archives and Libraries in South Lebanon (Jabal Amel)",
+      venue:
+        "Lebanese Library Association & Archives and Digital Media Lab, Beirut — contributor, damage maps",
+      year: "2026",
+      type: "Report Contribution",
+    },
+    {
+      title:
         "402 Payment Required: Agency, Dependency, and the Lebanese Official Gazette",
       venue: "University of Amsterdam — Master's Thesis",
       year: "2026",

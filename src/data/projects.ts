@@ -169,6 +169,48 @@ export const projects: Project[] = [
   },
 
   {
+    id: "documentary-nakba-maps",
+    status: "Live",
+    title: "Mapping the Documentary Nakba",
+    tagline:
+      "Damage maps for a report on what the war destroyed in South Lebanon's libraries and archives",
+    description:
+      "Maps produced for The Documentary Nakba (النكبة الوثائقية), a 164-page Arabic report on the impact of Israeli aggression on libraries and archives in South Lebanon (Jabal Amel). The report is the outcome of a two-year collective project, South Lebanon: Mapping Memory and Reclaiming Homeland, supported by the University of Amsterdam's Decolonial Seed Fund. It was launched on 27 November 2026 at the National Library of Lebanon, organized by the Lebanese Library Association (LLA) and the Archives and Digital Media Lab (ADML) in partnership with Biladi, under the patronage of the Lebanese Ministry of Culture. My contribution was the maps that accompany the field survey led by Ibrahim Issa, placing the surveyed institutions and their recorded damage against the geography of Israeli military presence.",
+    year: "November 2026",
+    category: "Cultural Data",
+    tags: [
+      "Cultural Heritage",
+      "Archives",
+      "Libraries",
+      "Damage Mapping",
+      "Documentation",
+      "South Lebanon",
+      "Arabic",
+    ],
+    featured: true,
+    metrics: "402 institutions surveyed · 111 recorded as totally destroyed",
+    caseStudy: {
+      problem:
+        "A field survey of 402 library and archival institutions in South Lebanon found that almost half had been damaged during the Israeli aggression, and 111 completely destroyed. As a table of numbers, that loss is hard to read as a pattern.",
+      whatIDid:
+        "Made the maps for the report's survey section, turning the survey records into a geographic view of where libraries and archives were damaged or destroyed, set against the extent of Israeli military presence.",
+      evidence: [
+        "Credited in the report's introduction for the maps accompanying the survey section",
+        "The maps show damage concentrated most heavily along the so-called \"Yellow Line\"",
+        "Launched at the National Library of Lebanon, 27 November 2026",
+      ],
+      lesson:
+        "Documentation is a form of protection. Without an accurate record of what existed and where, cultural heritage disappears twice: once when it is destroyed, and again when the knowledge of what was lost is gone. Mapping makes the pattern of that loss visible and harder to deny.",
+    },
+    highlights: [
+      "Produced the maps accompanying Part One of the report, the needs assessment and field survey led by Ibrahim Issa.",
+      "The report's introduction notes that the maps show a clear relationship between the extent of Israeli military presence and the scale of destruction.",
+      "Also listed among the report's contributors, alongside librarians, archivists, academics and the field survey team.",
+      "Part of a collective project with the ICA Palestine Archives Task Force, the archives advocacy group of the Middle East Librarians Association (MELA), and Just Archives.",
+    ],
+  },
+
+  {
     id: "dotfocus",
     status: "Live",
     title: "DotFocus",

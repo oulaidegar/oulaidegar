@@ -25,7 +25,8 @@ export default function WorkPage() {
         </h1>
         <div className="rule-double" />
         <p className="text-[15px] text-stone-600 dark:text-stone-400 max-w-2xl leading-relaxed pt-2">
-          Public-interest tools I designed and built on my own. Each one follows the same
+          Public-interest tools I designed and built, mostly on my own; where the work was
+          part of a collective effort, the entry says so. Each one follows the same
           shape: the problem, what I did, the evidence, and what it taught me about how
           technology should be governed.
         </p>
