@@ -217,7 +217,7 @@ export const projects: Project[] = [
     tagline:
       "Tracing how warnings about the Beirut port explosion moved through the Lebanese state",
     description:
-      "Who Knew? (مين كان بيعرف؟) is a trilingual reading tool built around the judicial indictment in the Beirut port explosion of 4 August 2020. It is designed to follow each warning about Warehouse 12 from office to office, show where it waited and where the trail stops, and link every claim back to the Arabic page it comes from. The public version is a working prototype: background facts about the ship and the cargo come from Human Rights Watch's published investigation, while the archive records, offices and people shown are fictional training examples used to test the method. No real indictment data has been published in it yet.",
+      "Who Knew? (مين كان بيعرف؟) is a trilingual reading tool built around the judicial indictment in the Beirut port explosion of 4 August 2020. It is designed to follow each warning about Warehouse 12 from office to office, show where it waited and where the trail stops, and link every claim back to the Arabic page it comes from. The public version is a working prototype: background facts about the ship and the cargo come from Human Rights Watch's published investigation, while the archive records, offices and people shown are fictional training examples used to test the method. No real indictment data has been published in it yet. The prototype is currently being reviewed by various journalists who have worked on the case.",
     year: "December 2026",
     category: "Democracy & Civic AI",
     tags: [
@@ -240,6 +240,7 @@ export const projects: Project[] = [
         "Designed and built a prototype that turns such a file into a traceable path: a timeline of each warning from desk to desk, a dossier comparing what was requested with what was documented, and a search that leads back to the Arabic page behind each claim. It runs on fictional records until real pages have been reviewed.",
       evidence: [
         "Working prototype online in Arabic, English and French",
+        "Currently being reviewed by various journalists who have worked on the case",
         "Each claim carries its type (documentary record, testimony, denial), its date and its source passage",
         "Published methodology, public corrections log and right-of-reply form",
       ],
