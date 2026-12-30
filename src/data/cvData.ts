@@ -167,6 +167,21 @@ export const cvData = {
       ],
     },
     {
+      title: "Who Knew? | مين كان بيعرف؟",
+      type: "Accountability & Document Verification Prototype",
+      period: "December 2026",
+      link: "https://electric-greenyellow-rail-12.hostingersite.com/ar",
+      description:
+        "A trilingual prototype built around the judicial indictment in the 2020 Beirut port explosion. Designed to trace how warnings moved between state institutions and to link every claim to its Arabic source page, separating documentary records from testimony and denials. The public demo runs on fictional records while the verification method is tested.",
+      technologies: [
+        "Data Journalism",
+        "Document Verification",
+        "Arabic Search",
+        "Privacy-by-Design",
+        "Multilingual",
+      ],
+    },
+    {
       title: "DotFocus",
       type: "Independent Web Application",
       period: "2025 — Present",

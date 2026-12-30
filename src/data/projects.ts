@@ -211,6 +211,52 @@ export const projects: Project[] = [
   },
 
   {
+    id: "who-knew",
+    status: "Prototype",
+    title: "Who Knew? | مين كان بيعرف؟",
+    tagline:
+      "Tracing how warnings about the Beirut port explosion moved through the Lebanese state",
+    description:
+      "Who Knew? (مين كان بيعرف؟) is a trilingual reading tool built around the judicial indictment in the Beirut port explosion of 4 August 2020. It is designed to follow each warning about Warehouse 12 from office to office, show where it waited and where the trail stops, and link every claim back to the Arabic page it comes from. The public version is a working prototype: background facts about the ship and the cargo come from Human Rights Watch's published investigation, while the archive records, offices and people shown are fictional training examples used to test the method. No real indictment data has been published in it yet.",
+    year: "December 2026",
+    category: "Democracy & Civic AI",
+    tags: [
+      "Accountability",
+      "Beirut Port Explosion",
+      "Judicial Documents",
+      "Document Verification",
+      "Data Journalism",
+      "Arabic",
+      "Multilingual",
+      "Lebanon",
+    ],
+    demo: "https://electric-greenyellow-rail-12.hostingersite.com/ar",
+    featured: true,
+    metrics: "Arabic, English and French · demo records are fictional",
+    caseStudy: {
+      problem:
+        "The question many people in Lebanon still ask about 4 August 2020 is who knew, and what they did about it. The answer sits in long Arabic legal documents, where it is hard to follow a single warning across institutions or to tell a documented fact from testimony or an accusation.",
+      whatIDid:
+        "Designed and built a prototype that turns such a file into a traceable path: a timeline of each warning from desk to desk, a dossier comparing what was requested with what was documented, and a search that leads back to the Arabic page behind each claim. It runs on fictional records until real pages have been reviewed.",
+      evidence: [
+        "Working prototype online in Arabic, English and French",
+        "Each claim carries its type (documentary record, testimony, denial), its date and its source passage",
+        "Published methodology, public corrections log and right-of-reply form",
+      ],
+      lesson:
+        "Accountability tools have to be as careful as the claims they carry. A stamp proves that a letter reached an office, not that anyone read it, and an indictment does not establish guilt. Those limits belong in the data model and the interface, not in a footnote.",
+    },
+    highlights: [
+      "Draws the 2,750 tonnes of ammonium nitrate unloaded in 2014 to scale on the warehouse floor, against the FBI's estimate of 552 tonnes that exploded, as reported by Human Rights Watch.",
+      "Shows gaps openly: unknown dates, missing replies and conflicting accounts are marked as such, and no waiting time is calculated when a date is uncertain.",
+      "Sets a rule that every named allegation needs two human reviewers before publication.",
+      "Treats the Arabic original as the primary reference, with translations labelled as reviewed or unofficial.",
+      "Does not log reader searches or load third-party tracking scripts.",
+      "Independent project, with no endorsement implied by any court, victims' families or organization.",
+    ],
+  },
+
+  {
     id: "dotfocus",
     status: "Live",
     title: "DotFocus",
